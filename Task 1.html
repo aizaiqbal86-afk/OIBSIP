@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnAI - Landing Page</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f8fafc;
+    color:#333;
+    line-height:1.6;
+}
+
+/* Navigation */
+
+header{
+    position:sticky;
+    top:0;
+    background:white;
+    box-shadow:0 2px 10px rgba(0,0,0,.1);
+    z-index:1000;
+}
+
+nav{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#333;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#2563eb;
+}
+
+/* Hero */
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    width:90%;
+    margin:auto;
+    min-height:90vh;
+    gap:40px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:55px;
+    color:#1e293b;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    padding:15px 35px;
+    border-radius:8px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+.hero-image{
+    flex:1;
+}
+
+.hero-image img{
+    width:100%;
+    border-radius:15px;
+}
+
+/* Features */
+
+.features{
+    background:white;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.features h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.feature-container{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#f1f5f9;
+    padding:30px;
+    width:300px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+.card h3{
+    color:#2563eb;
+    margin-bottom:15px;
+}
+
+/* About */
+
+.about{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.about h2{
+    font-size:40px;
+    margin-bottom:20px;
+}
+
+.about p{
+    max-width:900px;
+    margin:auto;
+    font-size:18px;
+}
+
+/* Testimonials */
+
+.testimonials{
+    background:#e0f2fe;
+    padding:80px 10%;
+    text-align:center;
+}
+
+.testimonials h2{
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.testimonial-box{
+    background:white;
+    padding:30px;
+    border-radius:10px;
+    max-width:700px;
+    margin:auto;
+}
+
+.testimonial-box h4{
+    color:#2563eb;
+    margin-top:15px;
+}
+
+/* Footer */
+
+footer{
+    background:#1e293b;
+    color:white;
+    text-align:center;
+    padding:40px;
+}
+
+footer a{
+    color:white;
+    text-decoration:none;
+}
+
+footer a:hover{
+    color:#60a5fa;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+nav{
+    flex-direction:column;
+}
+
+nav ul{
+    flex-direction:column;
+    margin-top:20px;
+}
+
+nav ul li{
+    margin:10px 0;
+}
+
+.hero{
+    flex-direction:column;
+    text-align:center;
+    padding:50px 0;
+}
+
+.hero-text h1{
+    font-size:38px;
+}
+
+.feature-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.card{
+    width:100%;
+    max-width:350px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">LearnAI</div>
+
+<div class="menu-icon" onclick="toggleMenu()">
+&#9776;
+</div>
+
+<ul id="menu">
+
+<li><a href="#">Home</a></li>
+<li><a href="#features">Features</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Learn Smarter with AI</h1>
+
+<p>
+Boost your career with professional courses in Web Development,
+Data Analytics, Artificial Intelligence and Programming.
+</p>
+
+<a href="#" class="btn">Get Started</a>
+
+</div>
+
+<div class="hero-image">
+
+<img src="./Image.jpeg" alt="Profile" style="width:300px; height:300px; border-radius:50%; object-fit:cover;">
+
+</div>
+
+</section>
+
+<section class="features" id="features">
+
+<h2>Our Features</h2>
+
+<div class="feature-container">
+
+<div class="card">
+<h3>Expert Mentors</h3>
+<p>Learn from experienced professionals through practical sessions.</p>
+</div>
+
+<div class="card">
+<h3>Live Projects</h3>
+<p>Build real-world projects to strengthen your portfolio.</p>
+</div>
+
+<div class="card">
+<h3>Certificates</h3>
+<p>Receive professional certificates after successful completion.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="about" id="about">
+
+<h2>About LearnAI</h2>
+
+<p>
+
+LearnAI is an online learning platform that helps students develop practical
+skills in Web Development, Artificial Intelligence, Programming and Data Analytics.
+Our mission is to make quality education accessible for everyone.
+
+</p>
+
+</section>
+
+<section class="testimonials">
+
+<h2>Student Testimonials</h2>
+
+<div class="testimonial-box">
+
+<p>
+
+"The courses are practical, engaging and helped me gain confidence in
+real-world projects. I highly recommend LearnAI."
+
+</p>
+
+<h4>- Aiza Iqbal</h4>
+
+</div>
+
+</section>
+
+<footer id="contact">
+
+<h3>Contact Us</h3>
+
+<p>Email: aizaiqbal86@gmail.com</p>
+
+<p>
+
+<a href="#">https://www.facebook.com/profile.php?id=61582233698224</a> |
+
+<a href="#">https://www.linkedin.com/in/aiza-iqbal-18b05a3b7/</a> |
+
+<a href="#">https://www.instagram.com/tech_hub_by_it_girl?igsh=MWY5NXg1N291dWtkOQ==</a>
+
+</p>
+
+<br>
+
+<p>© 2026 LearnAI. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
